@@ -1,6 +1,6 @@
 ---
 type: page
-title: Start here
+title: Start herea
 icon: 👋
 tags:
   - getting-started
@@ -8,7 +8,7 @@ tags:
 labels:
   - sample-content
 seo:
-  title: Start here — your Document360 Lotus project
+  title: Start herea
   description: What this project is, where its content lives, and how to make your first change.
 display:
   toc: true

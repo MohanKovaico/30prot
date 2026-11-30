@@ -19,6 +19,8 @@ project, which means one thing above all others:
 
 > **Your documentation lives in a Git repository, and the repository is the source of truth.**
 
+Hello world
+
 Everything else follows from that sentence. The pages you write are Markdown files. Their order is a
 file you can read. A change becomes visible to readers when it reaches the branch that publishes.
 

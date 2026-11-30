@@ -18,7 +18,13 @@ display:
 The best way to understand this project is to change something in it. This page is a safe thing to
 change, because it is sample content and nobody is relying on it.
 
+![Screenshot 2025-10-24 154837](../../assets/Images/Documentation/Screenshot%202025-10-24%20154837.png){dataalign="center" datadisplay="flex"}
+
+testing world… JARVIS
+
 ## From the portal
+
+![Screenshot 2025-10-24 160711](../../assets/Images/Documentation/Screenshot%202025-10-24%20160711.png){dataalign="center" datadisplay="flex"}
 
 [d360]: # 'multi-level-list styles="decimal,lower-alpha"'
 

@@ -18,6 +18,11 @@
           "paths": [
             { "langs": ["en"], "path": "start-here/a-tour-of-the-repository.md" }
           ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "start-here/your-first-change.md" }
+          ]
         }
       ]
     },
@@ -39,11 +44,6 @@
         {
           "paths": [
             { "langs": ["en"], "path": "writing/reuse.md" }
-          ]
-        },
-        {
-          "paths": [
-            { "langs": ["en"], "path": "start-here/your-first-change.md" }
           ]
         }
       ]

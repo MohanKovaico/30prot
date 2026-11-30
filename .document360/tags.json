@@ -35,6 +35,10 @@
       "group": "Topic"
     },
     {
+      "uniqueId": "jarvis",
+      "name": "JARVIS"
+    },
+    {
       "uniqueId": "publishing",
       "name": "publishing",
       "description": "Review, approval and getting content to readers.",

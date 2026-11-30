@@ -1,6 +1,7 @@
 {
   "serializerVersion": 1,
   "languages": [
+    { "code": "ar" },
     { "code": "en", "default": true }
   ],
   "nodes": [
